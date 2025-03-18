@@ -1,4 +1,4 @@
-#Documentación de la Práctica
+
 ## Introducción
 Este documento describe la arquitectura y funcionalidad de la aplicación desarrollada para la práctica, incluyendo los cambios implementados en este entregable.
 
