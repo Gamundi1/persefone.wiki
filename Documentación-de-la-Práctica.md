@@ -33,3 +33,6 @@ El diseño de la aplicación está definido en styles.css, con un enfoque en fle
 Diseño responsivo: Se utilizan grid-template-columns y grid-template-rows para organizar los componentes en diferentes tamaños de pantalla.
 Colores y temas: Predomina un fondo oscuro (#181c14) con acentos en blanco y tonos neutros para mejorar la legibilidad.
 Efectos visuales: Se emplean sombras y bordes redondeados (border-radius) para un diseño moderno.
+
+## Servidor
+La parte de servidor está desarrollada con Node 22 y ExpressJS para facilidad y rapidez de despliegue. En esta primera práctica el servidor solo sirve al cliente de todos los archivos necesarios para ejecutar el contenido y no cumple ninguna función extra, por lo que sirve de manera estática todo lo que se encuentra en la carpeta public.
