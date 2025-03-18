@@ -22,6 +22,11 @@ La aplicación utiliza RxJS para la comunicación entre componentes. Un Subject 
 Eventos de cambio de video: Cuando se selecciona un nuevo video en el video-carrousel-component, se actualizan las imágenes de los equipos en los componentes goals-component, stats-component y poll-component.
 Eventos de gol: Capturados por goals-component, que actualiza el marcador en tiempo real.
 
+## Generación de Subtítulos con Whisper de OpenAI
+Para mejorar la accesibilidad y la experiencia del usuario, los subtítulos de los videos han sido generados utilizando Whisper de OpenAI, un modelo avanzado de reconocimiento automático de voz (ASR).
+
+
+
 ## Diseño y Estilos
 El diseño de la aplicación está definido en styles.css, con un enfoque en flexibilidad y adaptabilidad:
 
