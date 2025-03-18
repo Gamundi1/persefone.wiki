@@ -1,4 +1,4 @@
-### Autores: Sergio Gamundí Barrientos
+### Autores: Sergio Gamundí Barrientos y Ramiro Martins
 
 ## Introducción
 Este documento describe la arquitectura y funcionalidad de la aplicación desarrollada para la práctica, incluyendo los cambios implementados en este entregable.
