@@ -6,9 +6,14 @@ Este documento describe la arquitectura y funcionalidad de la aplicación desarr
 ## Descripción de la Aplicación
 La aplicación es una plataforma interactiva que permite visualizar estadísticas y contenido multimedia sobre eventos deportivos. Está desarrollada utilizando Web Components, con integración de RxJS para la gestión de eventos asincrónicos.
 
+## Multimedia y VTT
+Para esta primera parte se han utilizado VTT's para calcular las estadísticas del partido, las cuales incluyen: precisión de pases, tiros a puerta y despejes; los córners y los goles, aunque si nos fijamos en los VTT también hemos marcado otros eventos (como fueras de juego) que usaremos más adelante. Actualmente los videos solo se encuentran en una calidad, aunque el objetivo es añadir diferentes calidades.
+
+## IA Offline
+Hemos utilizado la IA de 2 formas diferentes. Primero, utilizando la herramienta FFmpeg hemos creado una imagen del vídeo cada 2 segundos con el objetivo de conseguir el VTT con toda la información de pases, goles, tiros a puerta y despejes. Si bien el resultado era más o menos correcto hemos tenido que cambiarlo varias veces para que pueda satisfacer nuestras expectativas. Por otro lado, hemos utilizado Whisper de OpenAI para generar los subtítulos de ambos vídeos. 
+
 ## Estructura y Componentes
 La aplicación se compone de varios Web Components, cada uno con una función específica:
-
 header-component: Encabezado de la aplicación, que proporciona la navegación principal.
 video-carrousel-component: Un carrusel de videos que muestra momentos destacados del evento.
 goals-component: Un marcador en tiempo real que muestra los goles de cada equipo.
@@ -22,10 +27,6 @@ La aplicación utiliza RxJS para la comunicación entre componentes. Un Subject 
 
 Eventos de cambio de video: Cuando se selecciona un nuevo video en el video-carrousel-component, se actualizan las imágenes de los equipos en los componentes goals-component, stats-component y poll-component.
 Eventos de gol: Capturados por goals-component, que actualiza el marcador en tiempo real.
-
-## Generación de Subtítulos con Whisper de OpenAI
-Para mejorar la accesibilidad y la experiencia del usuario, los subtítulos de los videos han sido generados utilizando Whisper de OpenAI, un modelo avanzado de reconocimiento automático de voz (ASR).
-
 
 
 ## Diseño y Estilos
