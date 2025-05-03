@@ -15,9 +15,13 @@ Ahora el estado de la aplicación y las funcionalidades básicas se maneja media
 
 Se han añadido diferentes calidades para los videos, aunque en la presentación de la práctica no estaba el selector visible ya que todavía no se creaban los videos cuando se cambiaba la calidad y aparecían errores. Ahora en la web aparece el selector de video y la funcionalidad correcta, permitiendo cambiar la calidad de ambos videos en 720p, 1080p y 4k, siendo por defecto 1080p.
 
-- **Videos sincronizados**-
+- **Videos sincronizados**
 
 Ahora los videos de cada usuario se sincronizan mediante un reloj interno del servidor. Cuando un cliente inicia la aplicación o cambia de video hace una llamada HTTP al servidor para que este le devuelva el momento exacto en el que tiene que poner el video para sincronizarse, lo que activa todas las cues de los VTT's. Esta forma es una manera sencilla de resolver problemas de sincronización aunque nos obliga a no dejar que un usuario modifique el video ( excepto el volumen )
+
+- **Pantalla de carga**
+
+Esta es una incorporación posterior a la presentación. Se ha añadido una pantalla de carga cada vez que el usuario modifica un video ya sea cambiando la calidad o cambiando el partido para mejorar la experiencia de usuario ya que nos dimos cuenta de que cuando el video tarda en cargar ( cosa que en local no suele pasar pero en el servidor es más común ) aparece un pequeño desplazamiento en el contenido ( la métrica CLS de Google ).
 
 ## Nuevas funcionalidades añadidas con respecto a la práctica 2
 
