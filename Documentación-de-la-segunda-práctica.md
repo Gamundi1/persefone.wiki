@@ -33,7 +33,7 @@ Para implementar la IA Online, se ha recurrido a implementar el componente de li
 
 El modelo de IA utilizada ha sido el gpt-4o-mini-2024-07-18 que en peticiones sencillas funciona bastante bien y es sencillo de utilizar gracias a la librería "openai". Se ha utilizado esta por su buena velocidad y porque nos permitía pasarle la estructura del objeto que queremos de vuelta ( todos los modelos de openAI a partir del 4 permiten esto, similar a ollama pero no queríamos cargar al cliente con todo el trabajo ).
 
-- **Uso de WebSockets para ver los datos en el móvil". 
+- **Uso de WebSockets para ver los datos en el móvil**. 
 
 A partir de ahora, en la cabecera de la web, aparecerá la opción de crear una sala, lo que dará al usuario un código de habitación. Desde otro navegador móvil se podrá usar este código para unir a ambos usuarios a una sala de visualización conjunta. Cuando ambos sean avisados de que la habitación esta llena, al que creó la sala se le redirigirá al desktop.html, que mostrará solo la cabecera y el video mientras que al usuario que se unió se le muestran los datos del partido. Para poder gestionar estos eventos se utiliza la librería de "socket.io" y el servicio de event.service.js que redirige los eventos en función de si se está en una sala de visualización o no, con lo que conseguimos evitar el sobrecoste de usar sockets cuando el usuario no está en una sala.
 
