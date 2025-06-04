@@ -14,3 +14,6 @@ Durante esta etapa, se configuró el codificador de vídeo para insertar un keyf
 Con los vídeos y audios generados, se utilizó MP4Box para crear los manifiestos DASH (manifest.mpd) y HLS (manifest.m3u8). El empaquetado se realizó con segmentos de 4 segundos, ajustados a keyframes, siguiendo el perfil onDemand recomendado para vídeo bajo demanda.
 
 El empaquetado se realizó en formato CMAF, que permite que todos los segmentos estén dentro de archivos .mp4 únicos con rangos de bytes. Esto reduce la fragmentación de archivos y mejora el rendimiento al reproducir desde el navegador.
+
+## Cambios Adicionales
+Como cambios adicionales , hemos llevado a cabo alguna mejoras estéticas como una pantalla de carga para amenizar los momentos de carga entre cambio de videos o carga inicial de la pagina , se eliminaron las flechas para cambiar entre videos y se introdujeron botones debajo del video , en los cuales se puede elegir que video (partido) ver , además de poder elegir el streaming por red blockchain
