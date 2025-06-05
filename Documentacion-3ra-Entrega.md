@@ -17,3 +17,16 @@ El empaquetado se realizó en formato CMAF, que permite que todos los segmentos 
 
 ## Cambios Adicionales
 Como cambios adicionales , hemos llevado a cabo alguna mejoras estéticas como una pantalla de carga para amenizar los momentos de carga entre cambio de videos o carga inicial de la pagina , se eliminaron las flechas para cambiar entre videos y se introdujeron botones debajo del video , en los cuales se puede elegir que video (partido) ver , además de poder elegir el streaming por red blockchain
+
+## Blockchain
+
+Añadir un video por blockchain una vez teniamos toda la lógica de los videos adaptativos fue bastante sencillo. Para empezar utilizamos el servicio de live-peer ( https://livepeer.studio ). Usamos esta página ya que era muy sencilla de usar y no hacía falta añadir un wallet para ser usado. No ofrece tantas ventajas como Theta pero para cuando vimos las capacidades de este último ya teníamos el video publicado.
+
+## Lógica dentro del código
+
+Implementar los videos en código no supuso ningún problema ya que con el código publicado en Aula digital ya funcionaba bien y no tuvimos que cambiar nada. Ahora bien, cuando quisimos añadir que se pudiera cambiar la calidad de los videos y poder alternar entre automático o una calidad establecida, sí que tuvimos que modificar algunas cosas.
+En el componente de **video** hemos eliminado cómo se generaba el video antes para añadir esta nueva forma:
+![image](https://github.com/user-attachments/assets/f9143274-d4a8-4786-9843-0f4177e287c3)
+
+Lo primero que verificamos es si el video es en diferido o no ya que seguimos usando el servidor para sincronizar los videos y simular que están en directo. En caso del video en blockchain quisimos que este fuese en diferido y que funcione como un video normal y no un directo. En este caso el video se carga mediante la librería de HLS usando la URL que nos devuelve live-peer ( la URL que se ha generado a partir del video es esta -- https://vod-cdn.lp-playback.studio/raw/jxf4iblf6wlsyor6526t4tcmtmqa/catalyst-vod-com/hls/76d75sdq2vzftaaz/index.m3u8 -- ) pero todo el resto se mantiene igual que el código dado en clase.
+ 
